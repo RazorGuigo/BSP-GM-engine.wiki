@@ -1,5 +1,6 @@
 Todas as Variaveis, Callbacks & Funções se encontra em "engine.pwn", você pode ler e interpretar o que está escrito, caso queira desenvolver, escreva em: "ideias.inc", deve seguir o seguinte formato para não ser excluída:
-<code>
+
+`
 /*--------------------------------------------------------------------------------------
 Nome: Jubileu
 Idade: 21 (opcional)
@@ -17,5 +18,4 @@ public OnPlayerSpawn(playerid)
 //----------------------------------------------------------------------------------------
 
 //Codigo do outro contribuente...
-
-</code>
+`
